@@ -100,7 +100,7 @@ Recommended reading path:
 ## Method Execution Flow
 
 ```
-Initiation → Scoping → Contribution → Review → Approval → Audit
+Initiation → Specification → Execution → Review → Release
 ```
 
 Phase progression requires:
